@@ -3,12 +3,12 @@ import { Product } from '../types';
 export const PRODUCTS_DATA: Product[] = [
   {
     id: 'grp-ptl-01',
-    name: 'High-Precision Industrial Machine Tooling Block',
+    name: 'Precision Tooling Pins & Industrial Components',
     category: 'PRECISION TOOLING',
     type: 'CUSTOM_QUOTE_PRODUCT',
     sku: 'GRP-PTL-01',
-    shortDescription: 'High-precision hardened tool steel machining block for toolroom datum references and precision fixture setups.',
-    description: 'Custom precision ground industrial tooling block manufactured from high-grade alloy tool steel (HCHCR / D2). Engineered to sub-micron dimensional tolerances for toolroom Datum setup, VMC milling, and CMM quality inspection.',
+    shortDescription: 'High-precision hardened tool steel guide pins, ejector pins & precision ground machining components.',
+    description: 'Custom precision ground industrial tooling pins and components manufactured from high-grade alloy tool steel (HCHCR / D2 / Tungsten Carbide). Engineered to sub-micron dimensional tolerances for plastic moulding dies, press tools, and precision fixture setups.',
     mainImage: '/precision-tooling/precision.jpg',
     realPhotos: [
       '/precision-tooling/precision.jpg'
@@ -17,49 +17,19 @@ export const PRODUCTS_DATA: Product[] = [
     model3dKey: '',
     has3dModel: false,
     is3dIllustrative: false,
-    material: 'D2 Tool Steel / HCHCR Alloy Steel',
+    material: 'D2 Tool Steel / HCHCR / Tungsten Carbide',
     gstRate: 18,
-    manufacturingProcess: ['CNC Surface Grinding', 'VMC Precision Milling', 'Sub-Zero Heat Treatment', 'CMM Verification'],
-    applications: ['Toolroom Datum Setup', 'VMC Milling Reference', 'CMM Quality Inspection', 'Precision Jig Assembly'],
+    manufacturingProcess: ['CNC Surface Grinding', 'Centerless Grinding', 'VMC Milling', 'Sub-Zero Heat Treatment', 'CMM Verification'],
+    applications: ['Plastic Moulding Dies', 'Press Tooling Ejectors', 'Toolroom Datum Setup', 'Precision Jig Assembly'],
     customizationAvailable: true,
     leadTime: 'Available as per customer requirement',
     inStock: true,
     featured: true,
     technicalSpecs: {
       'Hardness': '60 ± 2 HRC',
-      'Flatness & Parallelism': '±0.003 mm',
+      'Tolerance Range': '±0.003 mm',
       'Surface Finish': 'Ra 0.15 micron mirror finish',
       'Coating': 'Anti-Rust Protective Coating'
-    }
-  },
-  {
-    id: 'grp-ptl-02',
-    name: 'Sub-Micron Precision Tooling Insert & Gauge Set',
-    category: 'PRECISION TOOLING',
-    type: 'CUSTOM_QUOTE_PRODUCT',
-    sku: 'GRP-PTL-02',
-    shortDescription: 'Precision ground tungsten carbide & hardened alloy steel tooling insert for high-accuracy VMC machining.',
-    description: 'Heavy-duty precision tooling insert engineered for extended wear resistance and high repeatability under high-speed milling operations.',
-    mainImage: '/precision-tooling/precision.jpg',
-    realPhotos: [
-      '/precision-tooling/precision.jpg'
-    ],
-    isRealPhoto: true,
-    model3dKey: '',
-    has3dModel: false,
-    is3dIllustrative: false,
-    material: 'Tungsten Carbide / EN31 Alloy Steel',
-    gstRate: 18,
-    manufacturingProcess: ['CNC Wire Cut EDM', 'Precision Profile Grinding', 'Vacuum Hardening'],
-    applications: ['High-Speed VMC Milling', 'Toolroom Datum Gauge', 'Production Tooling'],
-    customizationAvailable: true,
-    leadTime: 'Available as per customer requirement',
-    inStock: true,
-    featured: true,
-    technicalSpecs: {
-      'Hardness': '62 HRC',
-      'Concentricity': '±0.002 mm',
-      'Wear Resistance': 'High Wear Resistance Grade'
     }
   },
   {
