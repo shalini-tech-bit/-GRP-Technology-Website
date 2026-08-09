@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0B0F17;
+  color: #F3F4F6;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(220, 38, 38, 0.08) 0%, transparent 60%),
+    radial-gradient(circle at 100% 50%, rgba(42, 50, 65, 0.2) 0%, transparent 50%);
+}
+
+/* Custom Industrial Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F17;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A3241;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DC2626;
+}
+
+/* Glassmorphism & Industrial Card Utility */
+.glass-panel {
+  background: rgba(21, 27, 38, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(58, 69, 89, 0.4);
+}
+
+.glass-panel-glow {
+  background: rgba(21, 27, 38, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.15);
+}
+
+.metallic-gradient {
+  background: linear-gradient(135deg, #2A3241 0%, #151B26 50%, #0B0F17 100%);
+}
+
+.metallic-text {
+  background: linear-gradient(180deg, #FFFFFF 0%, #D1D5DB 60%, #9CA3AF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.red-glow-text {
+  text-shadow: 0 0 15px rgba(220, 38, 38, 0.6);
+}
