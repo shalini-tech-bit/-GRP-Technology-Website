@@ -2,6 +2,69 @@ import { Product } from '../types';
 
 export const PRODUCTS_DATA: Product[] = [
   {
+    id: 'grp-ptl-01',
+    name: 'High-Precision Industrial Machine Tooling Block',
+    category: 'PRECISION TOOLING',
+    type: 'STANDARD_PRODUCT',
+    price: 1450,
+    sku: 'GRP-PTL-01',
+    shortDescription: 'High-precision hardened tool steel machining block for toolroom datum references and precision fixture setups.',
+    description: 'Custom precision ground industrial tooling block manufactured from high-grade alloy tool steel (HCHCR / D2). Engineered to sub-micron dimensional tolerances for toolroom Datum setup, VMC milling, and CMM quality inspection.',
+    mainImage: '/precision-tooling/precision.jpg',
+    realPhotos: [
+      '/precision-tooling/precision.jpg'
+    ],
+    isRealPhoto: true,
+    model3dKey: '',
+    has3dModel: false,
+    is3dIllustrative: false,
+    material: 'D2 Tool Steel / HCHCR Alloy Steel',
+    gstRate: 18,
+    manufacturingProcess: ['CNC Surface Grinding', 'VMC Precision Milling', 'Sub-Zero Heat Treatment', 'CMM Verification'],
+    applications: ['Toolroom Datum Setup', 'VMC Milling Reference', 'CMM Quality Inspection', 'Precision Jig Assembly'],
+    customizationAvailable: true,
+    leadTime: 'Immediate Dispatch / 2-3 Days',
+    inStock: true,
+    featured: true,
+    technicalSpecs: {
+      'Hardness': '60 ± 2 HRC',
+      'Flatness & Parallelism': '±0.003 mm',
+      'Surface Finish': 'Ra 0.15 micron mirror finish',
+      'Coating': 'Anti-Rust Protective Coating'
+    }
+  },
+  {
+    id: 'grp-ptl-02',
+    name: 'Sub-Micron Precision Tooling Insert & Gauge Set',
+    category: 'PRECISION TOOLING',
+    type: 'STANDARD_PRODUCT',
+    price: 2850,
+    sku: 'GRP-PTL-02',
+    shortDescription: 'Precision ground tungsten carbide & hardened alloy steel tooling insert for high-accuracy VMC machining.',
+    description: 'Heavy-duty precision tooling insert engineered for extended wear resistance and high repeatability under high-speed milling operations.',
+    mainImage: '/precision-tooling/precision.jpg',
+    realPhotos: [
+      '/precision-tooling/precision.jpg'
+    ],
+    isRealPhoto: true,
+    model3dKey: '',
+    has3dModel: false,
+    is3dIllustrative: false,
+    material: 'Tungsten Carbide / EN31 Alloy Steel',
+    gstRate: 18,
+    manufacturingProcess: ['CNC Wire Cut EDM', 'Precision Profile Grinding', 'Vacuum Hardening'],
+    applications: ['High-Speed VMC Milling', 'Toolroom Datum Gauge', 'Production Tooling'],
+    customizationAvailable: true,
+    leadTime: 'Immediate Dispatch / 2-3 Days',
+    inStock: true,
+    featured: true,
+    technicalSpecs: {
+      'Hardness': '62 HRC',
+      'Concentricity': '±0.002 mm',
+      'Wear Resistance': 'High Wear Resistance Grade'
+    }
+  },
+  {
     id: 'grp-pt-01',
     name: 'High Precision Progressive Punching & Blanking Die',
     category: 'PRESS TOOLS',
@@ -196,12 +259,14 @@ export const PRODUCTS_DATA: Product[] = [
 ];
 
 export const CATEGORIES_LIST = [
+  'PRECISION TOOLING',
   'PRESS TOOLS',
   'JIGS & FIXTURES',
   'WELDING FIXTURES'
 ] as const;
 
 export const CATEGORY_COVERS: Record<string, string> = {
+  'PRECISION TOOLING': '/precision-tooling/precision.jpg',
   'PRESS TOOLS': '/press-tools/press-tool-1.jpg',
   'JIGS & FIXTURES': '/jig-and-fixture/jig-and-fixture-1.jpg',
   'WELDING FIXTURES': '/welding-fixture/welding-fixture.jpg',

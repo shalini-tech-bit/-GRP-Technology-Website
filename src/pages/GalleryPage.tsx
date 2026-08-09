@@ -16,6 +16,13 @@ interface GalleryItem {
 
 const GALLERY_ITEMS: GalleryItem[] = [
   {
+    id: 'g-0',
+    title: 'High-Precision Industrial Machine Tooling Block',
+    category: 'PRECISION TOOLING',
+    image: '/precision-tooling/precision.jpg',
+    isRealPhoto: true,
+  },
+  {
     id: 'g-1',
     title: 'Progressive Stamping Press Tool Die Assembly',
     category: 'PRESS TOOLS',
@@ -92,7 +99,7 @@ export const GalleryPage: React.FC<GalleryPageProps> = () => {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
-  const categories = ['ALL', 'PRESS TOOLS', 'JIGS & FIXTURES', 'WELDING'];
+  const categories = ['ALL', 'PRECISION TOOLING', 'PRESS TOOLS', 'JIGS & FIXTURES', 'WELDING'];
 
   const filtered = selectedCat === 'ALL'
     ? GALLERY_ITEMS

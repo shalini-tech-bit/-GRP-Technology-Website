@@ -3,7 +3,8 @@ export type ProductType = 'STANDARD_PRODUCT' | 'CUSTOM_QUOTE_PRODUCT';
 export type ProductCategory = 
   | 'PRESS TOOLS'
   | 'JIGS & FIXTURES'
-  | 'WELDING FIXTURES';
+  | 'WELDING FIXTURES'
+  | 'PRECISION TOOLING';
 
 export interface Product {
   id: string;
