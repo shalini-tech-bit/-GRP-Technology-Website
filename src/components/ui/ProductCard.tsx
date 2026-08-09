@@ -1,7 +1,6 @@
 import React from 'react';
 import { Product } from '../../types';
-import { useCart } from '../../context/CartContext';
-import { Box, ShoppingBag, FileText, ArrowRight, ShieldCheck, Camera } from 'lucide-react';
+import { Box, FileText, Camera } from 'lucide-react';
 
 interface ProductCardProps {
   product: Product;
@@ -9,9 +8,6 @@ interface ProductCardProps {
 }
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, navigate }) => {
-  const { addToCart } = useCart();
-  const isCustom = product.type === 'CUSTOM_QUOTE_PRODUCT';
-
   const handleCardClick = () => {
     navigate(`/product/${product.id}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -58,7 +54,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, navigate }) =
 
       {/* Product Information */}
       <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
-        <div className="space-y-1.5">
+        <div className="space-y-1.5 text-left">
           <span className="text-[11px] font-mono text-gray-400">SKU: {product.sku}</span>
           <h3
             onClick={handleCardClick}
@@ -77,38 +73,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, navigate }) =
           <span className="font-semibold text-white truncate max-w-[150px]">{product.material}</span>
         </div>
 
-        {/* Price & Primary CTA */}
-        <div className="pt-2 border-t border-grp-steel/50 flex items-center justify-between gap-2">
-          <div>
-            {isCustom ? (
-              <span className="text-xs font-bold text-amber-400 tracking-wider">PRICE ON REQUEST</span>
-            ) : (
-              <div className="flex flex-col">
-                <span className="text-[10px] text-gray-400">PRICE / UNIT</span>
-                <span className="text-base font-extrabold text-white">₹{product.price?.toLocaleString()}</span>
-              </div>
-            )}
-          </div>
-
-          <div className="flex items-center gap-1.5">
-            {isCustom ? (
-              <button
-                onClick={() => navigate(`/quote?product=${encodeURIComponent(product.name)}`)}
-                className="flex items-center gap-1.5 bg-grp-red hover:bg-grp-redHover text-white px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider shadow-glow-red transition-all"
-              >
-                <FileText className="w-3.5 h-3.5" />
-                <span>QUOTE</span>
-              </button>
-            ) : (
-              <button
-                onClick={() => addToCart(product, 1)}
-                className="flex items-center gap-1.5 bg-grp-steel hover:bg-grp-red text-white px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition-all"
-              >
-                <ShoppingBag className="w-3.5 h-3.5" />
-                <span>ADD</span>
-              </button>
-            )}
-          </div>
+        {/* Primary Action Button (No prices displayed) */}
+        <div className="pt-2 border-t border-grp-steel/50">
+          <button
+            onClick={() => navigate(`/quote?product=${encodeURIComponent(product.name)}`)}
+            className="w-full flex items-center justify-center gap-2 bg-grp-red hover:bg-grp-redHover text-white py-2.5 px-4 rounded-xl text-xs font-black uppercase tracking-wider shadow-glow-red transition-all"
+          >
+            <FileText className="w-4 h-4" />
+            <span>REQUEST A QUOTE</span>
+          </button>
         </div>
       </div>
     </div>
